@@ -1,0 +1,43 @@
+body {
+    background: #0d1117;
+    color: #e6edf3;
+    font-family: 'Segoe UI', sans-serif;
+    text-align: center;
+}
+
+.container {
+    margin: 30px auto;
+    width: 600px;
+    padding: 20px;
+    background: #161b22;
+    border-radius: 15px;
+    box-shadow: 0 0 20px #30363d;
+}
+
+input,
+button {
+    margin: 6px;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+}
+
+button {
+    background: #238636;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2ea043;
+}
+
+.hidden {
+    display: none;
+}
+
+img {
+    width: 100%;
+    margin-top: 10px;
+    border-radius: 10px;
+}
